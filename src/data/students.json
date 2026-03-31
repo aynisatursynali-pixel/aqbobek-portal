@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "username": "student1",
+    "name": "Ayan Akhmet",
+    "class": "10A",
+    "grades": {"Math":5,"Physics":4,"Chemistry":5,"English":4,"History":5},
+    "attendance": 96,
+    "stands": ["Math Stand","Physics Stand"],
+    "parentId": 1
+  },
+  {
+    "id": 2,
+    "username": "student2",
+    "name": "Dana Nurly",
+    "class": "10B",
+    "grades": {"Math":4,"Physics":5,"Chemistry":4,"English":5,"History":4},
+    "attendance": 92,
+    "stands": ["Chemistry Stand","History Stand"],
+    "parentId": 2
+  },
+  {
+    "id": 3,
+    "username": "student3",
+    "name": "Samat Zhan",
+    "class": "11A",
+    "grades": {"Math":5,"Physics":5,"Chemistry":4,"English":5,"History":5},
+    "attendance": 98,
+    "stands": ["Math Stand","English Stand"],
+    "parentId": 3
+  },
+  {
+    "id": 4,
+    "username": "student4",
+    "name": "Aruzhan Tursyn",
+    "class": "11B",
+    "grades": {"Math":3,"Physics":4,"Chemistry":5,"English":4,"History":5},
+    "attendance": 90,
+    "stands": ["Chemistry Stand","History Stand"],
+    "parentId": 4
+  },
+  {
+    "id": 5,
+    "username": "student5",
+    "name": "Nursultan Bek",
+    "class": "10A",
+    "grades": {"Math":5,"Physics":5,"Chemistry":5,"English":5,"History":4},
+    "attendance": 97,
+    "stands": ["Math Stand","Physics Stand"],
+    "parentId": 5
+  },
+  {
+    "id": 6,
+    "username": "student6",
+    "name": "Aigerim Serik",
+    "class": "10B",
+    "grades": {"Math":4,"Physics":4,"Chemistry":4,"English":5,"History":5},
+    "attendance": 93,
+    "stands": ["English Stand","History Stand"],
+    "parentId": 6
+  },
+  {
+    "id": 7,
+    "username": "student7",
+    "name": "Yerlan Omar",
+    "class": "11A",
+    "grades": {"Math":5,"Physics":4,"Chemistry":5,"English":4,"History":5},
+    "attendance": 95,
+    "stands": ["Math Stand","Physics Stand"],
+    "parentId": 7
+  },
+  {
+    "id": 8,
+    "username": "student8",
+    "name": "Aliya Kair",
+    "class": "11B",
+    "grades": {"Math":4,"Physics":5,"Chemistry":4,"English":5,"History":5},
+    "attendance": 91,
+    "stands": ["Chemistry Stand","History Stand"],
+    "parentId": 8
+  },
+  {
+    "id": 9,
+    "username": "student9",
+    "name": "Daniyar Zhum",
+    "class": "10A",
+    "grades": {"Math":5,"Physics":5,"Chemistry":5,"English":5,"History":5},
+    "attendance": 99,
+    "stands": ["Math Stand","English Stand"],
+    "parentId": 9
+  },
+  {
+    "id": 10,
+    "username": "student10",
+    "name": "Gulnar Yerk",
+    "class": "10B",
+    "grades": {"Math":4,"Physics":4,"Chemistry":5,"English":5,"History":4},
+    "attendance": 92,
+    "stands": ["Chemistry Stand","History Stand"],
+    "parentId": 10
+  }
+]

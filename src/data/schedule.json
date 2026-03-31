@@ -1,0 +1,42 @@
+[
+  {
+    "time": "08:00 - 08:45",
+    "subject": "Math",
+    "room": "101"
+  },
+  {
+    "time": "08:55 - 09:40",
+    "subject": "Physics",
+    "room": "203"
+  },
+  {
+    "time": "09:50 - 10:35",
+    "subject": "Chemistry",
+    "room": "305"
+  },
+  {
+    "time": "10:45 - 11:30",
+    "subject": "English",
+    "room": "102"
+  },
+  {
+    "time": "11:40 - 12:25",
+    "subject": "History",
+    "room": "201"
+  },
+  {
+    "time": "12:35 - 13:20",
+    "subject": "Biology",
+    "room": "304"
+  },
+  {
+    "time": "13:30 - 14:15",
+    "subject": "Geography",
+    "room": "202"
+  },
+  {
+    "time": "14:25 - 15:10",
+    "subject": "Computer Science",
+    "room": "401"
+  }
+]

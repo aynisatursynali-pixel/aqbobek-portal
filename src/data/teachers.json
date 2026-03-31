@@ -1,0 +1,12 @@
+[
+  {"id":1,"username":"teacher1","name":"Dinara Zhanar","subject":"Math","class":["10A","10B"]},
+  {"id":2,"username":"teacher2","name":"Serik Akim","subject":"Physics","class":["10A","11A"]},
+  {"id":3,"username":"teacher3","name":"Gulzhan Kairat","subject":"Chemistry","class":["10B","11B"]},
+  {"id":4,"username":"teacher4","name":"Askar Beken","subject":"English","class":["10A","10B","11A","11B"]},
+  {"id":5,"username":"teacher5","name":"Miras Zhum","subject":"History","class":["10A","11B"]},
+  {"id":6,"username":"teacher6","name":"Ainur Nur","subject":"Biology","class":["10B","11A"]},
+  {"id":7,"username":"teacher7","name":"Samat Yerlan","subject":"Geography","class":["10A","11B"]},
+  {"id":8,"username":"teacher8","name":"Bektas Omar","subject":"Computer Science","class":["10A","10B","11A"]},
+  {"id":9,"username":"teacher9","name":"Alua Serik","subject":"Art","class":["10B","11B"]},
+  {"id":10,"username":"teacher10","name":"Nurgul Aigerim","subject":"Music","class":["10A","11A"]}
+]

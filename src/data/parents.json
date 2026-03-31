@@ -1,0 +1,12 @@
+[
+  {"id":1,"username":"parent1","name":"Amina Akhmet","childrenIds":[1]},
+  {"id":2,"username":"parent2","name":"Bekzat Nurly","childrenIds":[2]},
+  {"id":3,"username":"parent3","name":"Zhanar Samat","childrenIds":[3]},
+  {"id":4,"username":"parent4","name":"Aruzhan Omar","childrenIds":[4]},
+  {"id":5,"username":"parent5","name":"Beksultan Nurs","childrenIds":[5]},
+  {"id":6,"username":"parent6","name":"Serik Aigerim","childrenIds":[6]},
+  {"id":7,"username":"parent7","name":"Omar Yerlan","childrenIds":[7]},
+  {"id":8,"username":"parent8","name":"Kair Aliya","childrenIds":[8]},
+  {"id":9,"username":"parent9","name":"Zhum Daniyar","childrenIds":[9]},
+  {"id":10,"username":"parent10","name":"Yerk Gulnar","childrenIds":[10]}
+]

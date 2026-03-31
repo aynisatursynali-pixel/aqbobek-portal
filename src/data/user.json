@@ -1,0 +1,43 @@
+{
+  "students": [
+    {"id":1,"username":"student1","password":"Student@123","name":"Ayan Akhmet","class":"10A","grades":{"Math":5,"Physics":4,"Chemistry":5,"English":4,"History":5},"attendance":96,"stands":["Math Stand","Physics Stand"],"parentId":1},
+    {"id":2,"username":"student2","password":"Student@123","name":"Dana Nurly","class":"10B","grades":{"Math":4,"Physics":5,"Chemistry":4,"English":5,"History":4},"attendance":92,"stands":["Chemistry Stand","History Stand"],"parentId":2},
+    {"id":3,"username":"student3","password":"Student@123","name":"Samat Zhan","class":"11A","grades":{"Math":5,"Physics":5,"Chemistry":4,"English":5,"History":5},"attendance":98,"stands":["Math Stand","English Stand"],"parentId":3},
+    {"id":4,"username":"student4","password":"Student@123","name":"Aruzhan Tursyn","class":"11B","grades":{"Math":3,"Physics":4,"Chemistry":5,"English":4,"History":5},"attendance":90,"stands":["Chemistry Stand","History Stand"],"parentId":4},
+    {"id":5,"username":"student5","password":"Student@123","name":"Nursultan Bek","class":"10A","grades":{"Math":5,"Physics":5,"Chemistry":5,"English":5,"History":4},"attendance":97,"stands":["Math Stand","Physics Stand"],"parentId":5},
+    {"id":6,"username":"student6","password":"Student@123","name":"Aigerim Serik","class":"10B","grades":{"Math":4,"Physics":4,"Chemistry":4,"English":5,"History":5},"attendance":93,"stands":["English Stand","History Stand"],"parentId":6},
+    {"id":7,"username":"student7","password":"Student@123","name":"Yerlan Omar","class":"11A","grades":{"Math":5,"Physics":4,"Chemistry":5,"English":4,"History":5},"attendance":95,"stands":["Math Stand","Physics Stand"],"parentId":7},
+    {"id":8,"username":"student8","password":"Student@123","name":"Aliya Kair","class":"11B","grades":{"Math":4,"Physics":5,"Chemistry":4,"English":5,"History":5},"attendance":91,"stands":["Chemistry Stand","History Stand"],"parentId":8},
+    {"id":9,"username":"student9","password":"Student@123","name":"Daniyar Zhum","class":"10A","grades":{"Math":5,"Physics":5,"Chemistry":5,"English":5,"History":5},"attendance":99,"stands":["Math Stand","English Stand"],"parentId":9},
+    {"id":10,"username":"student10","password":"Student@123","name":"Gulnar Yerk","class":"10B","grades":{"Math":4,"Physics":4,"Chemistry":5,"English":5,"History":4},"attendance":92,"stands":["Chemistry Stand","History Stand"],"parentId":10}
+  ],
+  "teachers": [
+    {"id":1,"username":"teacher1","password":"Teacher@123","name":"Dinara Zhanar","subject":"Math","class":["10A","10B"]},
+    {"id":2,"username":"teacher2","password":"Teacher@123","name":"Serik Akim","subject":"Physics","class":["10A","11A"]},
+    {"id":3,"username":"teacher3","password":"Teacher@123","name":"Gulzhan Kairat","subject":"Chemistry","class":["10B","11B"]},
+    {"id":4,"username":"teacher4","password":"Teacher@123","name":"Askar Beken","subject":"English","class":["10A","10B","11A","11B"]},
+    {"id":5,"username":"teacher5","password":"Teacher@123","name":"Miras Zhum","subject":"History","class":["10A","11B"]},
+    {"id":6,"username":"teacher6","password":"Teacher@123","name":"Ainur Nur","subject":"Biology","class":["10B","11A"]},
+    {"id":7,"username":"teacher7","password":"Teacher@123","name":"Samat Yerlan","subject":"Geography","class":["10A","11B"]},
+    {"id":8,"username":"teacher8","password":"Teacher@123","name":"Bektas Omar","subject":"Computer Science","class":["10A","10B","11A"]},
+    {"id":9,"username":"teacher9","password":"Teacher@123","name":"Alua Serik","subject":"Art","class":["10B","11B"]},
+    {"id":10,"username":"teacher10","password":"Teacher@123","name":"Nurgul Aigerim","subject":"Music","class":["10A","11A"]}
+  ],
+  "parents": [
+    {"id":1,"username":"parent1","password":"Parent@123","name":"Amina Akhmet","childrenIds":[1]},
+    {"id":2,"username":"parent2","password":"Parent@123","name":"Bekzat Nurly","childrenIds":[2]},
+    {"id":3,"username":"parent3","password":"Parent@123","name":"Zhanar Samat","childrenIds":[3]},
+    {"id":4,"username":"parent4","password":"Parent@123","name":"Aruzhan Omar","childrenIds":[4]},
+    {"id":5,"username":"parent5","password":"Parent@123","name":"Beksultan Nurs","childrenIds":[5]},
+    {"id":6,"username":"parent6","password":"Parent@123","name":"Serik Aigerim","childrenIds":[6]},
+    {"id":7,"username":"parent7","password":"Parent@123","name":"Omar Yerlan","childrenIds":[7]},
+    {"id":8,"username":"parent8","password":"Parent@123","name":"Kair Aliya","childrenIds":[8]},
+    {"id":9,"username":"parent9","password":"Parent@123","name":"Zhum Daniyar","childrenIds":[9]},
+    {"id":10,"username":"parent10","password":"Parent@123","name":"Yerk Gulnar","childrenIds":[10]}
+  ],
+  "admins": [
+    {"id":1,"username":"admin1","password":"Admin@123","name":"Askar Baimenov"},
+    {"id":2,"username":"admin2","password":"Admin@123","name":"Gulnar Zhaksylyk"},
+    {"id":3,"username":"admin3","password":"Admin@123","name":"Samat Ermek"}
+  ]
+}
